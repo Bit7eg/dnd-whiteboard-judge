@@ -1,0 +1,22 @@
+{
+  "name": "dnd-whiteboard-judge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Independent acceptance judge for the Long Story Short and Excalidraw integration",
+  "scripts": {
+    "start:fixtures": "node fixtures/server.mjs",
+    "test": "playwright test",
+    "test:protocol": "playwright test tests/protocol.spec.mjs",
+    "report": "playwright show-report"
+  },
+  "dependencies": {
+    "@longstoryshort/vtt-sdk": "0.9.0"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2"
+  },
+  "engines": {
+    "node": ">=24.0.0"
+  }
+}

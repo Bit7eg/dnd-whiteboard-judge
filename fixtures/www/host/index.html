@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Judge reference host</title>
+  </head>
+  <body>
+    <main>
+      <h1>Эталонный хост судьи</h1>
+      <p>Роль: <strong data-testid="role"></strong></p>
+      <p>Соединение: <strong data-testid="connection-status">connecting</strong></p>
+      <p>В outbox: <strong data-testid="outbox-count">0</strong></p>
+
+      <section data-testid="character-card" data-character-id="">
+        <h2>Карточка персонажа</h2>
+        <dl>
+          <div>Текущие HP: <span data-testid="hp-current">—</span></div>
+          <div>Максимум HP: <span data-testid="hp-max">—</span></div>
+          <div>Временные HP: <span data-testid="hp-temp">—</span></div>
+        </dl>
+      </section>
+
+      <section>
+        <h2>Чат</h2>
+        <ul data-testid="chat"></ul>
+      </section>
+
+      <section>
+        <h2>Лист</h2>
+        <iframe
+          data-testid="lss-sheet"
+          title="Независимый имитатор листа Long Story Short"
+          width="640"
+          height="480"
+        ></iframe>
+      </section>
+    </main>
+    <script type="module" src="/host.js"></script>
+  </body>
+</html>

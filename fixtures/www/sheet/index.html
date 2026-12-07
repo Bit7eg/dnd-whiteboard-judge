@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Independent LSS sheet simulator</title>
+  </head>
+  <body>
+    <main>
+      <h1>Независимый имитатор листа</h1>
+      <p>Персонаж: <strong data-testid="sheet-character-id"></strong></p>
+      <p>HP: <span data-testid="sheet-hp-current">7</span>/<span data-testid="sheet-hp-max">7</span>; temp: <span data-testid="sheet-hp-temp">0</span></p>
+      <button type="button" data-testid="damage-2">Урон 2</button>
+      <button type="button" data-testid="set-temp-3">Временные HP 3</button>
+      <button type="button" data-testid="duplicate-health">Повторить HP</button>
+      <button type="button" data-testid="roll-d20">Бросок d20</button>
+      <button type="button" data-testid="duplicate-roll">Повторить payload броска</button>
+    </main>
+    <script type="module" src="/sheet.js"></script>
+  </body>
+</html>
